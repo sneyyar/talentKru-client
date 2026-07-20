@@ -1,0 +1,429 @@
+/* Centered Card Login Styling */
+
+.login-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100vw;
+  background-color: var(--bg-primary); /* #f7f9fb */
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+/* Card Container */
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--bg-card); /* #ffffff */
+  border: 1px solid var(--border-color); /* outline-variant */
+  border-radius: 12px;
+  padding: 2.5rem;
+  box-shadow: 0px 4px 20px rgba(15, 23, 42, 0.05); /* shadow-ambient */
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 2rem 1.5rem;
+  }
+}
+
+.login-logo-container {
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-logo {
+  height: 3rem;
+  width: auto;
+  object-fit: contain;
+}
+
+.login-header-centered {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.login-header-centered h2 {
+  font-family: var(--font-title);
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.02em;
+}
+
+.login-header-centered p {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  text-align: left;
+}
+
+.form-group-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.form-group label {
+  display: block;
+  font-family: var(--font-title);
+  font-size: 0.75rem; /* text-xs */
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0;
+  padding-left: 2px;
+}
+
+.forgot-password-link {
+  font-family: var(--font-title);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-blue);
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  min-height: auto;
+}
+
+.forgot-password-link:hover {
+  text-decoration: underline;
+  color: var(--accent-blue-hover);
+}
+
+.input-icon-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 0.875rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.login-input {
+  padding-left: 2.5rem !important;
+  padding-right: 2.5rem !important;
+  width: 100%;
+  border-radius: 8px !important;
+  font-size: 0.875rem !important;
+  background-color: var(--bg-card) !important;
+}
+
+.login-actions-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.25rem;
+}
+
+.remember-me-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.remember-me-label {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: 0;
+  text-transform: none;
+  font-weight: normal;
+  letter-spacing: normal;
+  cursor: pointer;
+}
+
+.remember-me-checkbox {
+  cursor: pointer;
+}
+
+.login-btn {
+  width: 100%;
+  min-height: 44px;
+  font-family: var(--font-title);
+  font-weight: 600;
+  font-size: 0.875rem;
+  border-radius: 12px; /* rounded-xl */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.login-btn:active {
+  transform: scale(0.98);
+}
+
+.login-btn-primary {
+  background-color: var(--accent-purple);
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 4px 12px var(--accent-purple-glow);
+}
+
+.login-btn-primary:hover {
+  background-color: var(--accent-purple-hover);
+}
+
+.login-btn-sso {
+  background-color: var(--bg-secondary); /* surface-container */
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.login-btn-sso:hover {
+  background-color: var(--bg-tertiary);
+  border-color: var(--border-color-hover);
+}
+
+.login-footer-text {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  text-align: center;
+  margin-top: 2rem;
+  line-height: 1.5;
+}
+
+.login-footer-text a {
+  color: var(--accent-blue);
+  font-weight: 600;
+}
+
+.login-footer-text a:hover {
+  color: var(--accent-blue-hover);
+  text-decoration: underline;
+}
+
+/* Demo Simulator Credentials Helper styling */
+.login-demo-helper {
+  margin-top: 1.5rem;
+  border-top: 1px dashed var(--border-color);
+  padding-top: 1rem;
+  width: 100%;
+  text-align: left;
+}
+
+.login-demo-title {
+  font-family: var(--font-title);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.login-demo-toggle-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: var(--accent-purple);
+  font-family: var(--font-title);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: auto;
+}
+
+.login-demo-toggle-btn:hover {
+  color: var(--accent-purple-hover);
+}
+
+.login-demo-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.login-demo-item {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.15s ease;
+}
+
+.login-demo-item:hover {
+  border-color: var(--accent-purple);
+  background-color: var(--bg-tertiary);
+}
+
+.login-demo-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.login-demo-name {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.login-demo-email {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.login-demo-role {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+/* SSO Modal Selector */
+.sso-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(27, 27, 28, 0.6);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.sso-modal {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 24px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: var(--shadow-lg);
+  text-align: left;
+  animation: scaleUp 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sso-modal h3 {
+  font-family: var(--font-title);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.sso-modal p {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+}
+
+.sso-options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-height: 280px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.sso-user-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: var(--bg-card);
+  transition: all 0.15s ease;
+  width: 100%;
+  text-align: left;
+  min-height: auto;
+}
+
+.sso-user-item:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--accent-purple);
+  transform: translateY(-1px);
+}
+
+.sso-user-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border-color);
+}
+
+.sso-user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.sso-user-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.sso-user-role-dept {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleUp {
+  from { transform: scale(0.95); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

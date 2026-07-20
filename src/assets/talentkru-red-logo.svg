@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100">
+  <defs>
+    <linearGradient id="redGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:rgb(200, 16, 46);stop-opacity:1" />
+      <stop offset="100%" style="stop-color:rgb(230, 40, 70);stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(10, 15)">
+    <!-- Abstract Connective Mark -->
+    <path d="M0 10C0 4.47715 4.47715 0 10 0H40V20H20V70H0V10Z" fill="url(#redGradient)"/>
+    <path d="M45 0H60C65.5228 0 70 4.47715 70 10V30L50 10H45V0Z" fill="url(#redGradient)" opacity="0.8"/>
+    <path d="M45 40L70 70H50L30 45L45 40Z" fill="url(#redGradient)"/>
+    
+    <!-- Unified Wordmark -->
+    <text x="90" y="52" font-family="Geist, sans-serif" font-weight="700" font-size="40" fill="#1a1c1e">Talent<tspan fill="rgb(200, 16, 46)">Kru.ai</tspan></text>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <g transform="translate(15, 15)">
+    <!-- Abstract Connective Mark (Solid Red rgb(200, 16, 46)) -->
+    <path d="M0 10C0 4.47715 4.47715 0 10 0H40V20H20V70H0V10Z" fill="rgb(200, 16, 46)"/>
+    <path d="M45 0H60C65.5228 0 70 4.47715 70 10V30L50 10H45V0Z" fill="rgb(200, 16, 46)" opacity="0.8"/>
+    <path d="M45 40L70 70H50L30 45L45 40Z" fill="rgb(200, 16, 46)"/>
+  </g>
+</svg>

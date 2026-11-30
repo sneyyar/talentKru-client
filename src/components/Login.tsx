@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { db, type User } from '../services/db';
+import { API_ENDPOINTS } from '../config/api';
 import { Mail, Lock, Eye, EyeOff, Key, X } from 'lucide-react';
 import redLogo from '../assets/talentkru-red-logo.svg';
 import './Login.css';
@@ -53,7 +54,7 @@ export const Login: React.FC<LoginProps> = ({ onLoginSuccess, onToast, prefillEm
     setLoading(true);
     try {
       // 1. Attempt login via TalentKru Local MCP REST API
-      const tokenUrl = 'http://localhost:8000/api/v1/token';
+      const tokenUrl = API_ENDPOINTS.token;
       const formBody = new URLSearchParams();
       formBody.append('username', email.trim());
       formBody.append('password', password);
@@ -86,7 +87,7 @@ export const Login: React.FC<LoginProps> = ({ onLoginSuccess, onToast, prefillEm
         }
 
         // 2. Fetch User Profile from server
-        const profileUrl = 'http://localhost:8000/api/v1/users/me';
+        const profileUrl = API_ENDPOINTS.currentUser;
         const profileResponse = await fetch(profileUrl, {
           method: 'GET',
           headers: {

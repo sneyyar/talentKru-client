@@ -25,7 +25,7 @@ npm install
 ```
 
 ### 2. Configure Environment (Optional)
-By default, the client is pre-configured to communicate with the local backend at `http://localhost:8000/api/v1`. If your backend runs on a different port, update the API URLs in the login component.
+By default, the client is configured via `.env` (`VITE_API_BASE_URL`) to communicate with the local backend at `http://localhost:8000/api/v1`. If your backend runs on a different host or port, copy `.env.example` to `.env` (or `.env.local`) and update `VITE_API_BASE_URL`.
 
 ### 3. Start Development Server
 Launch the Vite development server with Hot Module Replacement (HMR) enabled:
